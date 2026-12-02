@@ -11,7 +11,13 @@ public class AutoDrive extends LinearOpMode {
 
 
 
+    @Override
+    public void runOpMode() {
 
+    }
 
-
+    @Override
+    public void waitForStart() {
+        super.waitForStart();
+    }
 }
