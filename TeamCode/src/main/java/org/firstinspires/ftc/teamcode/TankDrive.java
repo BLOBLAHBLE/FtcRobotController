@@ -1,10 +1,12 @@
 package org.firstinspires.ftc.teamcode;
 
+import com.qualcomm.robotcore.eventloop.opmode.Disabled;
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 
 //I like donuts
+//@Disabled
 @TeleOp
 public class TankDrive extends OpMode {
 
@@ -34,8 +36,8 @@ public class TankDrive extends OpMode {
     @Override
     public void loop() {
 
-        double right = -gamepad1.right_stick_y * gamepad1.right_stick_y;
-        double left = -gamepad1.left_stick_y * gamepad1.left_stick_y;
+        double right = -gamepad1.right_stick_y * gamepad1.right_stick_y * gamepad1.right_stick_y;
+        double left = -gamepad1.left_stick_y * gamepad1.left_stick_y * gamepad1.left_stick_y;
 
         double strafe = 0;
         if (gamepad1.right_bumper) strafe += 1;
